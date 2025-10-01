@@ -1,0 +1,12 @@
+{
+  "name": "sunmirror",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "build": "yarn workspaces run build",
+    "dev:web": "yarn --cwd apps/web dev",
+    "dev:api": "yarn --cwd apps/api dev",
+    "dev:worker": "yarn --cwd apps/worker dev",
+    "docker:build": "docker build -f apps/web/Dockerfile -t martindstone/sunmirror-web . && docker build -f apps/api/Dockerfile -t martindstone/sunmirror-api . && docker build -f apps/worker/Dockerfile -t martindstone/sunmirror-worker ."
+  }
+}

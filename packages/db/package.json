@@ -1,0 +1,13 @@
+{
+  "name": "@sunmirror/db",
+  "private": true,
+  "version": "0.1.0",
+  "dependencies": {
+    "drizzle-orm": "^0.36.0",
+    "pg": "^8.11.3"
+  },
+  "devDependencies": {
+    "drizzle-kit": "^0.24.0",
+    "typescript": "^5.5.0"
+  }
+}
